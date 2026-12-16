@@ -21,6 +21,10 @@
 - **Shared Drive & Permission Fixes:** Troubleshooting access-denied errors on network shares and verifying security group/NTFS permissions.
 - **Endpoint & Connectivity Troubleshooting:** Diagnosing workstation sign-in issues, VPN/network connectivity hiccups, and device sync problems.
 
+### 🌐 Networking & Infrastructure
+*Hands-on network design, VLAN segmentation, and security enforcement labs.*
+- **[Small Business Network Design & Segmentation](https://github.com/SH6N35/Coffee-Network):** Multi-VLAN retail coffee shop topology featuring Router-on-a-Stick inter-VLAN routing, centralized DHCP pools, WPA2-PSK guest wireless, and Extended ACL traffic isolation.
+
 ---
 
 ## 📜 Certifications & Core Stack
