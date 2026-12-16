@@ -1,7 +1,7 @@
 # Hi, I'm Shane! 👋
 
 ### **IT Professional | Systems Administration, Networking & Technical Support**
-📍 Dallas, TX | [LinkedIn Profile](https://www.linkedin.com/in/shane-goodman-b97372290/) | ✉️ shanegoodman5835@gmail.com
+📍 Dallas, TX | [LinkedIn](https://www.linkedin.com/in/shane-goodman-b97372290/) | ✉️ shanegoodman5835@gmail.com
 
 ---
 
