@@ -29,7 +29,7 @@
 
 ## 📜 Certifications & Core Stack
 - **CompTIA Network+** *Completed December 2026*
-- **Stack:** Windows Server, Windows 11 Pro, Linux (KVM/Cockpit), Microsoft Entra ID, Intune, GLPI.
+- **Stack:** Windows Server, Windows 11 Pro, Linux (KVM/Cockpit), Microsoft Entra ID, Intune, GLPI, Cisco Packet Tracer.
 
 ---
 
