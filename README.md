@@ -14,6 +14,7 @@
 - **[Adding a Client to the Domain](https://github.com/SH6N35/AddingDeviceToDomain):** Configure, secure, and join a virtualized Windows 11 client workstation.
 - **[Cloud Identity & Intune](https://github.com/SH6N35/Cloud-Identity-Management):** Microsoft Entra ID hybrid sync and MDM endpoint compliance management.
 - **[Exchange Online Shared Mailbox](https://github.com/SH6N35/SharedMailbox):** Provisioning, delegation (`Send As` / `Sent Items` routing), and Outlook validation in Microsoft 365.
+- [Microsoft 365 Teams Group](https://github.com/SH6N35/TeamsGroup) *:* Provisioning, ownership/membership setup, privacy configuration, and Teams validation.
 
 ### 🎧 IT Support & Help Desk Scenarios
 *Practical examples of resolving common Tier 1/Tier 2 support tickets and endpoint requests.*
